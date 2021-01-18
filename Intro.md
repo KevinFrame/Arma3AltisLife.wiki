@@ -5,7 +5,7 @@ The comprehensive Altis Life Wiki can be found [here](https://wiki.olympus-enter
 Arma 3 Altis Life has two separate inventories that you need to be aware of. They are the Arma 3 inventory and the Altis Life mod inventory.
 
 ## Player Information
-![Player Info](/images/player-info.jpg)
+![Player Info](https://github.com/KevinFrame/Arma3AltisLife/wiki/images/player-info.jpg)
 Your character's relevant information is located in the lower right and from top to bottom is:
 - Carry Capacity (Some items take up more then one point)
 - Health (replenish with food like tactical bacon)
@@ -14,7 +14,7 @@ Your character's relevant information is located in the lower right and from top
 - Bounty (bounty of over $75k and you can be arrested)
 
 ## Arma 3 Inventory
-![Inventory](/images/inventory.jpg)
+![Inventory](https://github.com/KevinFrame/Arma3AltisLife/wiki/images/inventory.jpg)
 The Arma 3 inventory is accessed by pressing the `i` key. It is intended to manage the following:
 - Weapons
 - Attachments
@@ -28,7 +28,7 @@ The Arma 3 inventory is accessed by pressing the `i` key. It is intended to mana
 - First Aid Kits
 
 ## Altis Life Inventory
-![Altis Inventory](/images/altis-inventory.jpg)
+![Altis Inventory](https://github.com/KevinFrame/Arma3AltisLife/wiki/images/altis-inventory.jpg)
 The Altis Life inventory can be acced by pressing the `y` key and clicking on the second tap of that menu. This inventory is for managing things like:
 - Food
 - Water
